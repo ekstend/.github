@@ -43,10 +43,16 @@ Derselbe Senior-Berater, der im Erstgespräch sitzt, ist auch der, der im Projek
 ---
 
 **Ekstend Unternehmensberatungsgesellschaft mbH**
-Mies-van-der-Rohe-Str. 6 · 80807 München
-Zweitstandort: Weiden in der Oberpfalz
 
-[ekstend.de](https://www.ekstend.de) · [LinkedIn](https://www.linkedin.com/company/ekstend)
+**Hauptsitz München**<br>
+Mies-van-der-Rohe-Str. 6<br>
+80807 München
+
+**Zweitstandort Oberpfalz**<br>
+Pfarrplatz 1<br>
+92637 Weiden i.d.Opf.
+
+[ekstend.de](https://www.ekstend.de) · [LinkedIn](https://www.linkedin.com/company/ekstend) · [Instagram](https://www.instagram.com/ekstend_it/) · [Facebook](https://www.facebook.com/p/Ekstend-100083364460015/) · [TikTok](https://www.tiktok.com/@ekstend_it) · [YouTube](https://www.youtube.com/@Ekstend_it)
 
 ---
 
@@ -98,9 +104,15 @@ The senior consultant who sits in the first call is the one who delivers the pro
 ---
 
 **Ekstend Unternehmensberatungsgesellschaft mbH**
-Mies-van-der-Rohe-Str. 6 · 80807 Munich, Germany
-Also in Weiden, Bavaria
 
-[ekstend.de](https://www.ekstend.de/en) · [LinkedIn](https://www.linkedin.com/company/ekstend)
+**Headquarters Munich**<br>
+Mies-van-der-Rohe-Str. 6<br>
+80807 Munich, Germany
+
+**Second location Oberpfalz**<br>
+Pfarrplatz 1<br>
+92637 Weiden i.d.Opf., Germany
+
+[ekstend.de](https://www.ekstend.de/en) · [LinkedIn](https://www.linkedin.com/company/ekstend) · [Instagram](https://www.instagram.com/ekstend_it/) · [Facebook](https://www.facebook.com/p/Ekstend-100083364460015/) · [TikTok](https://www.tiktok.com/@ekstend_it) · [YouTube](https://www.youtube.com/@Ekstend_it)
 
 </details>
